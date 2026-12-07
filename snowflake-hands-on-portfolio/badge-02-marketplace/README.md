@@ -5,7 +5,7 @@ The workshop covered direct shares, Marketplace data, and warehouse cost control
 ## Join local and reference data
 
 Run [attendance_and_weather.sql](attendance_and_weather.sql) in Snowsight with an existing warehouse. The join uses location and date, and preserves dates where weather data is missing. Expect three attendance totals and two weather matches. A missing weather row stays labeled `missing`.
-snowflake-hands-on-portfolio/badge-02-marketplace/missing weather.png
+![Query results showing a date with missing weather data](missing%20weather.png)
 
 In a project that uses a Marketplace listing, check that its data is unique at the selected location/date grain before joining it to local records. Duplicate weather records at that grain can inflate attendance totals if the data is aggregated after the join.
 
