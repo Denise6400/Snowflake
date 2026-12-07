@@ -11,7 +11,7 @@ The workshop game-log project used JSON event ingestion, IP geolocation enrichme
 5. Run the sample load and validation again to simulate a replay. The target should still contain three unique events.
 
 The task can be run manually while suspended. To try the five-minute schedule, run `ALTER TASK SNOWFLAKE_PORTFOLIO_DEMO.GAME_EVENTS.LOAD_EVENTS RESUME;`. Suspend the task again after the demo. Queries and task runs can use warehouse credits.
-
+![Snowflake task history showing successful runs](load-logs-enhanced-task-history.png)
 ## Troubleshooting
 
 - **Empty stream** · Check whether the raw sample was inserted after stream creation and whether a successful MERGE already consumed the changes. Inspect the raw table and task history first.
